@@ -2,7 +2,7 @@ So, nicely that now we have a terrain and player. Let's make something on our te
 Let's start with *grass*.
 
 ## What do we need?
-WhitestormJS has built-in function **addGrass()**. It automatically adds grass sprites to some places on the ground.
+WhitestormJS has built-in function `addGrass`. It automatically adds grass sprites to some places on the ground.
 Here is example of using it:
 
 ```javasript
@@ -32,7 +32,7 @@ Here is example of using it:
 
 ```
 
-*@options*:
+`@options`:
  - coords - array of coordinates {x:-, y:-}
 
 ![Grass](http://4.1m.yt/HC2hD7rRw.png)
