@@ -1,6 +1,6 @@
 
 
-Include *three.js* and *cannon.js* libraries.
+Include [*three.js*](http://threejs.org/) and [*cannon.js*](http://www.cannonjs.org/) libraries.
 Include script tag pointing to **Whitestorm.js** library to your *head* or *after body*:
 
 ```html
