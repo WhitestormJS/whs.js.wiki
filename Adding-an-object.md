@@ -22,7 +22,7 @@ GAME.sphere = GAME.addObject("sphere",
 });
 ```
 
-**Note** that *GAME.sphere* is used only for setting it as an object (returned from this func.)
+**Note** that `GAME.sphere` is used only for setting it as an object (returned from this func.)
 You can write only:
 ```javascript
 GAME.addObject("sphere",
@@ -33,7 +33,7 @@ Instead of:
 GAME.sphere = GAME.addObject("sphere",
 ```
 
-##### What you can give to *WHS* object:
+##### What you can give to `WHS` object:
 
 - **geometryOptions** - geometry options for *THREE.JS* and *CANNON.JS*
 - **materialOptions** - *THREE.JS* material options. Will be passed to *THREE.Mesh(geometry, material{{with this options}})*
@@ -46,7 +46,7 @@ GAME.sphere = GAME.addObject("sphere",
 ###### Add compound face
 
 You can add a face for appending element's side-to-side.
-Use *addComoundFace* for generating a geometry with one Face3 adn 3 vertices.
+Use `addCompoundFace` for generating a geometry with one Face3 and 3 vertices.
 
 ```javascript
 GAME.sphere.addCompoundFace();
