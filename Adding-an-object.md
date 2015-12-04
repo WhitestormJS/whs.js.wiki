@@ -12,7 +12,7 @@ GAME.sphere = GAME.addObject("sphere",
     onlyvis: false, // If set true - no physic for this object
     materialOptions: { // ThreeJs material options
         color: 0xffffff,
-        kind: "basic"
+        type: "basic"
     },
     pos: { // position in space
         x: 0,
