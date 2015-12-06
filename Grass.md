@@ -1,8 +1,9 @@
-So, nicely that now we have a terrain and player. Let's make something on our terrain!
-Let's start with *grass*.
+Now that we have a player, and terrain to place them on, let's add grass.
 
 ## What do we need?
-WhitestormJS has built-in function `addGrass`. It automatically adds grass sprites to some places on the ground.
+
+WhitestormJS has a built-in function for adding grass: `addGrass`. It automatically adds grass sprites to some places on the ground.
+
 Here is example of using it:
 
 ```javasript
@@ -17,7 +18,7 @@ Here is example of using it:
       });
     }
   }
-
+  // GAME is an instance of WHS.init
   GAME.addGrass(GAME.ground, {
     coords: grasscoords // Grass places on terrain.
   });
