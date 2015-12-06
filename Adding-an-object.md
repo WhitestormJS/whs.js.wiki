@@ -1,6 +1,6 @@
-Every *WHS* object is a combination of **THREE.JS** and **CANNON.JS** rendering and physical meshes/geometries, initialized with using JSON to edit their parameters, like *radius, width, height, mass, position, etc.*
+Every WhitestormJS object is a combination of Three.js and Cannon.js rendering and physical meshes/geometries, initialized with using JSON to edit their parameters, like `radius, width, height, mass, position`, etc.
 
-Here is a basic example of adding a sphere to our *GAME* world object:
+Here is a basic example of adding a sphere to `GAME`, an instance of `WHS.init`:
 
 ```javascript
 GAME.sphere = GAME.addObject("sphere",
@@ -23,7 +23,7 @@ GAME.sphere = GAME.addObject("sphere",
 ```
 
 **Note** that `GAME.sphere` is used only for setting it as an object (returned from this func.)
-You can write only:
+You could just do:
 ```javascript
 GAME.addObject("sphere",
 ```
@@ -33,7 +33,7 @@ Instead of:
 GAME.sphere = GAME.addObject("sphere",
 ```
 
-##### What you can give to `WHS` object:
+##### Sphere options:
 
 - **geometryOptions** - geometry options for *THREE.JS* and *CANNON.JS*
 - **materialOptions** - *THREE.JS* material options. Will be passed to *THREE.Mesh(geometry, material{{with this options}})*
@@ -43,7 +43,7 @@ GAME.sphere = GAME.addObject("sphere",
 - **onlyvis** - If set *true* - only *THREE.JS* object [without physic]
 
 
-###### Add compound face
+###### Adding a compound face
 
 You can add a face for appending element's side-to-side.
 Use `addCompoundFace` for generating a geometry with one Face3 and 3 vertices.
