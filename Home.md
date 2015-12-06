@@ -21,32 +21,7 @@ WhitestormJS is [hosted by jsDelivr](http://www.jsdelivr.com/projects/whitestorm
 ## Installation
 [![forthebadge](http://forthebadge.com/images/badges/uses-js.svg)](https://github.com/search?l=JavaScript&q=%23javasript&ref=searchresults&type=Repositories&utf8=%E2%9C%93)
 
-\* It is advised to download your own copies of the following libraries, as large changes can break backwards compatibility.
-
-Include [Three.js](http://threejs.org/build/three.min.js) and [Cannon.js](http://schteppe.github.io/cannon.js/build/cannon.min.js) libraries.
-Include script tag linking the [WhitestormJS](https://cdn.jsdelivr.net/whitestormjs/latest/whitestorm.min.js) library in your `head` or after your `body`:
-
-```html
-<script src="three.js"></script>
-<script src="cannon.js"></script>
-<!-- WhitestormJS library -->
-<script src="{path_to_lib}/whitestorm.js"></script>
-```
-
-After adding these libraries, you can configure your game:
-```javascript
-var GAME = new WHS.init({
-    anaglyph: false, // Anaglyph effect.
-    helper: false, // Cannon.js shape helper
-    stats: "fps", // fps, ms, mb or false if not need.
-    wagner: WAGNER, // wagner library variable
-    gravity: { // Physics gravity.
-        x: 0,
-        y: -200,
-        z: 0
-    }
-});
-```
+Installation instructions can be found [here](https://github.com/sasha240100/WhitestormJS/wiki/How-to-install).
 
 [![Join the chat at https://gitter.im/sasha240100/WhitestormJS](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/sasha240100/WhitestormJS?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
