@@ -1,7 +1,7 @@
+\* It is advised to download your own copies of the following libraries, as large changes can break backwards compatibility.
 
-
-Include [*three.js*](http://threejs.org/) and [*cannon.js*](http://www.cannonjs.org/) libraries.
-Include script tag pointing to **Whitestorm.js** library to your *head* or *after body*:
+Include [Three.js](http://threejs.org/build/three.min.js) and [Cannon.js](http://schteppe.github.io/cannon.js/build/cannon.min.js) libraries.
+Include script tag linking the [WhitestormJS](https://cdn.jsdelivr.net/whitestormjs/latest/whitestorm.min.js) library in your `head` or after your `body`:
 
 ```html
 <script src="three.js"></script>
@@ -10,17 +10,17 @@ Include script tag pointing to **Whitestorm.js** library to your *head* or *afte
 <script src="{path_to_lib}/whitestorm.js"></script>
 ```
 
-After adding libs you need to configure your game:
+After adding these libraries, you can configure your game:
 ```javascript
-var GAME = new WHS.init( THREE, CANNON,
-{
+var GAME = new WHS.init({
     anaglyph: false, // Anaglyph effect.
     helper: false, // Cannon.js shape helper
     stats: "fps", // fps, ms, mb or false if not need.
     wagner: WAGNER, // wagner library variable
-    gravity: { // Physic gravity.
+    gravity: { // Physics gravity.
         x: 0,
         y: -200,
         z: 0
     }
 });
+```
