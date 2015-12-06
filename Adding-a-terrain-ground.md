@@ -1,4 +1,4 @@
-Use `addGround` function to generate a terrain or ground object.
+You can use the `addGround` function to generate a terrain or ground object.
 
 **Example:**
 ```javascript
