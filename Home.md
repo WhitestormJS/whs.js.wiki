@@ -26,12 +26,6 @@ Installation instructions can be found [here](https://github.com/sasha240100/Whi
 
 [![Join the chat at https://gitter.im/sasha240100/WhitestormJS](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/sasha240100/WhitestormJS?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
-## Examples:
- * [FPS](http://192.241.128.187/current/)  (First person example with Wagner effects and terrain.)
- * [Basic](http://192.241.128.187/current/examples/basic.html)  (Basic "Hello world!" example.)
- * [Material](http://192.241.128.187/current/examples/basic_material.html)  (Basic example with material.)
- * [Object/Icosahedron](http://192.241.128.187/current/examples/basic_object.html)  (Icosahedron from *Three.js* example.)
-
 ### Author: 
 @sasha240100 [![forthebadge](https://img.shields.io/twitter/url/http/alexbuzin.me.svg?style=social)](https://twitter.com/intent/tweet?text=Check+this+developer:&url=http%3A%2F%2Falexbuzin.me)
 
