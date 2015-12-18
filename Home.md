@@ -19,6 +19,9 @@ WhitestormJS is [hosted by jsDelivr](http://www.jsdelivr.com/projects/whitestorm
 
 ![WhitestormJS](https://raw.githubusercontent.com/sasha240100/WhitestormJS/master/logos/logo-big.png)
 
+## Examples
+Examples can be found [here](https://github.com/sasha240100/WhitestormJS/wiki/Examples).
+
 ## Installation
 [![forthebadge](http://forthebadge.com/images/badges/uses-js.svg)](https://github.com/search?l=JavaScript&q=%23javasript&ref=searchresults&type=Repositories&utf8=%E2%9C%93)
 
