@@ -1,4 +1,3 @@
-# Contributing to WhitestormJS
 
 Contributions to WhitestormJS are welcome; to make things easier, we've included a [Getting Started](#getting-started) section.
 
