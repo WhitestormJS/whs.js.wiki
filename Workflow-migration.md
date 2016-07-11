@@ -2,4 +2,4 @@ This page is for those who found a problem after updating WhitestormJS from orig
 
   Fix                     |  Description    | Commit sha
  ------------------------ | --------------- | --------------
- `npm install happypack`  | New dependency  | https://github.com/WhitestormJS/whitestorm.js/commit/e8d4140081968981771247be2b02cc9162fbca2d
+ `npm install happypack`  | New dependency  | [e8d4140](https://github.com/WhitestormJS/whitestorm.js/commit/e8d4140081968981771247be2b02cc9162fbca2d)
