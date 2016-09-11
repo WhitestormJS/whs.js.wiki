@@ -5,3 +5,4 @@
    - `.setNative()` removed. Use `.native = myMesh` instead.
    - `.getNative()` removed. Use `.native` instead.
    - `.getParent()` removed. Use `.parent` instead.
+   - `.setParams()` removed. Use `.params = {}` instead. 
