@@ -4,7 +4,7 @@
 [[Making a plugin]]
 
 *Articles*
-"Developing a street basketball game. Part ll: Throw a ball into a basket.":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-ll-throw-a-ball-into-a-basket-261f123d6e9c#.kzfh37hm2
 "Developing a street basketball game. Part lll: Level selecting and stats":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-lll-level-selecting-and-stats-b076747b13b3#.bm0sq8qcn
+"Developing a street basketball game. Part ll: Throw a ball into a basket.":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-ll-throw-a-ball-into-a-basket-261f123d6e9c#.kzfh37hm2
 "Developing a street basketball game. Part I: Getting workflow ready":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-i-getting-workflow-ready-f4f6968e4d10#.3dt28ae7e
 "WhitestormJS r10. New story. /*Top 7 new changes*/":https://medium.com/whitestormjs-framework/whitestormjs-r10-new-story-top-7-new-changes-174bc9a873a3#.jxeqt9i44
