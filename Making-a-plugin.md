@@ -1,4 +1,3 @@
-# Making a whitestorm.js plugin
 ### INSTRUCTION: Installation
 
 1. Make a new repository.
