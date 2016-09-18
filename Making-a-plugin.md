@@ -1,3 +1,5 @@
+To make a plugin it is recommended to use **[generator-whs-plugin](https://github.com/WhitestormJS/generator-whs-plugin)**. There you can easily choose whether you will use [Babel](https://babeljs.io/) or not in your plugin, easily fill `package.json` and `bower.json` if needed. 
+
 ### INSTRUCTION: Installation
 
 1. Make a new repository.
