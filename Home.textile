@@ -2,6 +2,7 @@
 "Migrating":https://github.com/WhitestormJS/whitestorm.js/wiki/Migration
 [[Contributing to WhitestormJS]]
 [[Making a plugin]]
+Plugin registry _(coming soon)_
 
 *Articles*
 "Developing a street basketball game. Part lll: Level selecting and stats":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-lll-level-selecting-and-stats-b076747b13b3#.bm0sq8qcn
