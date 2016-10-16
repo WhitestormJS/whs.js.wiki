@@ -6,3 +6,15 @@
    - `.getNative()` removed. Use `.native` instead.
    - `.getParent()` removed. Use `.parent` instead.
    - `.setParams()` removed. Use `.params = {}` instead.
+- **Object-oriented System -> Component-oriented System.**
+Usage:
+```javascript
+@MeshComponent
+class BasicSphere extends Component {
+```
+- Classes changed:
+   - `WHS.Camera` -> `WHS.CameraComponent` decorator.
+   - `WHS.Light` -> `WHS.LighgtComponent` decorator.
+   - `WHS.Shape` -> `WHS.MeshComponent` decorator. (`WHS.Shape` now replaces `WHS.Shape2D`)
+   - `WHS.Shape` physics part -> `WHS.PhysicsComponent` decorator.
+   - `WHS.Shape` softbody processing part -> `WHS.SoftbodyComponent` decorator.
