@@ -2,7 +2,7 @@
 "Migrating":https://github.com/WhitestormJS/whitestorm.js/wiki/Migration
 [[Contributing to WhitestormJS]]
 [[Making a plugin]]
-Plugin registry _(coming soon)_
+"Plugin registry":http://whitestormjs.xyz/plugins/
 
 *Articles*
 "*MDN:* Building up a basic demo with Whitestorm.js":https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Building_up_a_basic_demo_with_Whitestorm.js
