@@ -11,6 +11,12 @@ Usage:
 ```javascript
 @MeshComponent
 class BasicSphere extends Component {
+// ...
+```
+Or:
+```javascript
+const mesh = new THREE.Mesh();
+const componentFromMesh = WHS.MeshComponent(new WHS.Component(mesh));
 ```
 - Classes changed:
    - `WHS.Camera` -> `WHS.CameraComponent` decorator.
