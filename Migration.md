@@ -16,7 +16,7 @@ class BasicSphere extends Component {
 Or:
 ```javascript
 const mesh = new THREE.Mesh();
-const componentFromMesh = WHS.MeshComponent(new WHS.Component(mesh));
+const elementFromMesh = WHS.Element(mesh, [WHS.MeshComponent]);
 ```
 - Classes changed:
    - `WHS.Camera` -> `WHS.CameraComponent` decorator.
