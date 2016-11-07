@@ -1,8 +1,8 @@
-"**API DOCUMENTATION**":http://whitestormjs.xyz/
+"**API DOCUMENTATION**":https://whsjs.io/
 "Migrating":https://github.com/WhitestormJS/whitestorm.js/wiki/Migration
 [[Contributing to WhitestormJS]]
 [[Making a plugin]]
-"Plugin registry":http://whitestormjs.xyz/plugins/
+"Plugin registry":https://whsjs.io/plugins/
 
 *Articles*
 "*MDN:* Building up a basic demo with Whitestorm.js":https://developer.mozilla.org/en-US/docs/Games/Techniques/3D_on_the_web/Building_up_a_basic_demo_with_Whitestorm.js
@@ -12,4 +12,4 @@
 "WhitestormJS r10. New story. /*Top 7 new changes*/":https://medium.com/whitestormjs-framework/whitestormjs-r10-new-story-top-7-new-changes-174bc9a873a3#.jxeqt9i44
 
 *Tools*
-"Playground":http://whitestormjs.xyz/playground/
+"Playground":https://whsjs.io/playground/
