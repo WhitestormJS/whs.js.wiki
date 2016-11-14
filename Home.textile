@@ -1,3 +1,5 @@
+test: can i edit anyone's wiki?
+
 "**API DOCUMENTATION**":https://whsjs.io/
 "Migrating":https://github.com/WhitestormJS/whitestorm.js/wiki/Migration
 [[Contributing to WhitestormJS]]
