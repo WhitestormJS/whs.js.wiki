@@ -4,6 +4,8 @@
 [[Making a plugin]]
 "Plugin registry":https://whsjs.io/plugins/
 
+*[[List of projects]]*
+
 *Articles*
 [David Walsh Blog]
 "Getting Started with Whitestorm.js":https://davidwalsh.name/started-whitestormjs
