@@ -1,5 +1,5 @@
-# TODO LIST (Proposal or todo features)
-_**Feel free to edit this list, add new todos, etc.**_
+List of **proposal** or **todo** features.
+> _**Feel free to edit this list, add new todos, etc.**_
 
 ## API
 - TODO.
