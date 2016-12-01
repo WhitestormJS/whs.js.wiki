@@ -1,4 +1,4 @@
-"**API DOCUMENTATION**":https://whsjs.io/
+"**DOCUMENTATION & API**":https://whsjs.readme.io/docs
 "Migrating":https://github.com/WhitestormJS/whitestorm.js/wiki/Migration
 [[TODO]]
 [[Contributing to WhitestormJS]]
