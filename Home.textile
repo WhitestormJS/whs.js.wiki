@@ -7,6 +7,16 @@
 
 *[[List of projects]]*
 
+**v2.x.x**
+
+[Undeclared Variable]
+"WhitestormJS vs. Three.js":http://undeclaredvariable.com/whitestormjs-vs-three-js/
+
+[Hackernoon]
+"Migrating to WhitestormJS v2 beta. Module system":https://hackernoon.com/migrating-to-whitestormjs-v2-beta-module-system-2eeaeda08a80#.hm2d9q1gz
+
+**v1.x.x**
+
 *Articles*
 [David Walsh Blog]
 "Getting Started with Whitestorm.js":https://davidwalsh.name/started-whitestormjs
