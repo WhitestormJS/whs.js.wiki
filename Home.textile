@@ -5,9 +5,12 @@
 [[Making a plugin]]
 "Plugin registry":https://whsjs.io/plugins/
 
-*[[List of projects]]*
+*Articles*
 
 **v2.x.x**
+
+[David Walsh Blog]
+"WhitestormJS v2 Beta: New Ecosystem":https://davidwalsh.name/whitestormjs-v2-beta-ecosystem
 
 [Undeclared Variable]
 "WhitestormJS vs. Three.js":http://undeclaredvariable.com/whitestormjs-vs-three-js/
@@ -17,7 +20,6 @@
 
 **v1.x.x**
 
-*Articles*
 [David Walsh Blog]
 "Getting Started with Whitestorm.js":https://davidwalsh.name/started-whitestormjs
 
