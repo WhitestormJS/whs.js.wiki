@@ -31,5 +31,8 @@
 "Developing a street basketball game. Part I: Getting workflow ready":https://medium.com/whitestormjs-framework/developing-a-street-basketball-game-part-i-getting-workflow-ready-f4f6968e4d10#.3dt28ae7e
 "WhitestormJS r10. New story. /*Top 7 new changes*/":https://medium.com/whitestormjs-framework/whitestormjs-r10-new-story-top-7-new-changes-174bc9a873a3#.jxeqt9i44
 
-*Tools*
-"Playground":https://whsjs.io/playground/
+*Boilerplates*
+
+"whitestorm-typescript-boilerplate": https://github.com/WhitestormJS/whitestorm-typescript-boilerplate
+"whitestorm-app-boilerplate": https://github.com/WhitestormJS/whitestorm-app-boilerplate
+"whitestorm-template":https://github.com/mwcz/whitestorm-template
