@@ -1,1 +1,1 @@
-[API DOCUMENTATION](http://whitestormjs.xyz/)
+[API DOCUMENTATION](http://whsjs.readme.io/)
