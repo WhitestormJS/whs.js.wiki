@@ -1,4 +1,12 @@
-##r11 → r12 (dev)
+### v2.0.0-beta.8 -> v2.0.0-beta.9
+
+- WHS.Model -> WHS.Importer
+
+
+
+-----
+
+## r11 → r12 (dev)
 
 - `WHS.World` `.setScene()` is now `.importScene()`
 - (`WHS.Shape`, `WHS.Light`, `WHS.Camera`)
