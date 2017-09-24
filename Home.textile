@@ -8,6 +8,8 @@
 *Articles*
 
 **v2.x.x**
+[Medium]
+"What’s new in Whitestorm.js V2":https://medium.com/whitestormjs-framework/whats-new-in-whitestorm-js-v2-c81c1f3ab960
 
 [David Walsh Blog]
 "WhitestormJS v2 Beta: New Ecosystem":https://davidwalsh.name/whitestormjs-v2-beta-ecosystem
