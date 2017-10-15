@@ -38,3 +38,4 @@
 "whitestorm-typescript-boilerplate":https://github.com/WhitestormJS/whitestorm-typescript-boilerplate
 "whitestorm-app-boilerplate":https://github.com/WhitestormJS/whitestorm-app-boilerplate
 "whitestorm-template":https://github.com/mwcz/whitestorm-template
+"WhiteStormJS Electron Boilerplate":https://github.com/psychobolt/whitestorm-react-electron-boilerplate
